@@ -55,6 +55,7 @@ main nav {
   & td.lv {
     font-size: 1.4em;
     line-height: 1;
+    white-space: nowrap;
   }
   & td > .thin {
     display: inline-block;
