@@ -1244,15 +1244,11 @@ print <<"HTML";
         </dl>
         <div class="box" id="items">
           <h2 class="in-toc">所持品</h2>
-<<<<<<< HEAD
-          <textarea name="items">$pc{items}</textarea>
-=======
           @{[ textarea 'items', '', 'onchange="changeEquipMod()"' ]}
           <ul class="annotate">
             <li>装備欄や影響表欄と同じように、<code>\@器用度+1</code>や<code>\@防護点+1</code>のように記述すると、<span class="text-em">常時</span>有効な上昇効果が自動計算されます。<br>
               有効な項目は、装飾品欄と同様です。
           </ul>
->>>>>>> f9dd11a4 (⚡ 追加: 一覧データの文字数と数値の範囲を制限 (#403))
         </div>
       </div>
       <div id="area-items-R">
